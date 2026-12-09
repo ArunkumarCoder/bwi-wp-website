@@ -72,7 +72,7 @@ get_header();
 	<div class="container">
 		<div class="agency-banner">
 			<div class="agency-banner__media">
-				<?php echo bwi_img( 'agency-laptop.svg', 'Laptop displaying the Be With Innovations logo', 520, 340, 'loading="lazy"' ); // phpcs:ignore ?>
+				<?php echo bwi_img( 'agency-laptop.png', 'Laptop displaying the Be With Innovations logo', 998, 548, 'loading="lazy"' ); // phpcs:ignore ?>
 			</div>
 			<div class="agency-banner__content">
 				<h2 class="agency-banner__title" id="agency-title">Your <span class="nowrap">behind-the-scenes</span> development team</h2>

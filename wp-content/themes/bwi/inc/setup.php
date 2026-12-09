@@ -81,6 +81,8 @@ function bwi_option( $key ) {
 		'location'  => '',
 		'hours'     => '',
 		'linkedin'  => '#',
+		'facebook'  => '#',
+		'instagram' => '#',
 		'github'    => '#',
 		'youtube'   => '#',
 		'founder'   => '',
@@ -108,6 +110,8 @@ add_action(
 			'company'  => array( 'Legal company name', 'text', 'Be With Innovations' ),
 			'founder'  => array( 'Founder / leadership introduction (About page)', 'textarea', '' ),
 			'linkedin' => array( 'LinkedIn URL', 'url', '#' ),
+			'facebook' => array( 'Facebook URL', 'url', '#' ),
+			'instagram' => array( 'Instagram URL', 'url', '#' ),
 			'github'   => array( 'GitHub URL', 'url', '#' ),
 			'youtube'  => array( 'YouTube URL', 'url', '#' ),
 		);

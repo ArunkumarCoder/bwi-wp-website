@@ -846,3 +846,4 @@ a.card:hover .card__link .icon { transform: translateX(3px); }
 
 /* Header logo image */
 .brand__logo { display: block; width: auto; height: 35px; }
+.brand__logo--footer { height: 35px; }

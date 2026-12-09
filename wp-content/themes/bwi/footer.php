@@ -6,9 +6,9 @@
  */
 
 $bwi_social = array(
-	'linkedin' => 'LinkedIn',
-	'github'   => 'GitHub',
-	'youtube'  => 'YouTube',
+	'linkedin'  => 'LinkedIn',
+	'facebook'  => 'Facebook',
+	'instagram' => 'Instagram',
 );
 ?>
 </main>
@@ -17,8 +17,8 @@ $bwi_social = array(
 	<div class="container">
 		<div class="site-footer__grid">
 			<div class="site-footer__brand">
-				<a class="brand brand--light" href="<?php echo esc_url( bwi_url() ); ?>" aria-label="Be With Innovations – home">
-					<?php get_template_part( 'template-parts/logo', null, array( 'context' => 'f' ) ); ?>
+				<a class="brand brand--light" href="<?php echo esc_url( bwi_url() ); ?>">
+					<img class="brand__logo brand__logo--footer" src="<?php echo esc_url( BWI_URI . '/assets/img/logo-white.png' ); ?>" alt="Be With Innovations – home" width="1377" height="312" loading="lazy" decoding="async">
 				</a>
 				<p class="site-footer__tagline">Your Reliable Technology Partner</p>
 			</div>
